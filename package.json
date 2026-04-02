@@ -1,0 +1,19 @@
+{
+  "name": "civic-complaints-system",
+  "version": "1.0.0",
+  "description": "Online Complaint Registration and Management System for Urban Civic Issues",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "install-deps": "cd backend && npm install"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "uuid": "^8.3.2",
+    "xyz": "^5.0.0"
+  }
+}
